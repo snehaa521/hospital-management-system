@@ -9,9 +9,7 @@
 
 </div>
 
-<div align="center">
-
-▶️ **[Watch the 1-minute demo](YOUR_DEMO_LINK)**
+<div align=“center">
 
 </div>
 
@@ -111,5 +109,3 @@ flowchart LR
 ## 📌 Note
 
 This is a **course project** built for learning. To respect course guidelines and avoid plagiarism, the full source code is **not shared publicly**.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL) [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
