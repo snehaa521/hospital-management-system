@@ -10,6 +10,8 @@
 </div>
 
 <div align=“center">
+    
+▶️ **[Watch the 1-minute demo](https://drive.google.com/file/d/1atIcqkmvtyXCOEA8KXarTqVU-PPB9WBJ/view?usp=sharing)**
 
 </div>
 
